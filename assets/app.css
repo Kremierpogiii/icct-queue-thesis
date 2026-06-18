@@ -1,0 +1,276 @@
+:root {
+  --icct-primary: #0d47a1;
+  --icct-primary-dark: #082d66;
+  --window-1: #1565c0;
+  --window-2: #00897b;
+  --window-3: #e65100;
+  --card-radius: 0.75rem;
+}
+
+body.icct-app {
+  background: linear-gradient(180deg, #eef2f7 0%, #f8f9fa 45%, #f8f9fa 100%);
+  min-height: 100vh;
+}
+
+.icct-navbar {
+  background: linear-gradient(135deg, var(--icct-primary-dark), var(--icct-primary)) !important;
+  box-shadow: 0 4px 20px rgba(13, 71, 161, 0.25);
+}
+
+.icct-hero {
+  background: linear-gradient(135deg, var(--icct-primary-dark) 0%, var(--icct-primary) 55%, #1976d2 100%);
+  color: #fff;
+  border: none;
+  border-radius: var(--card-radius);
+  box-shadow: 0 12px 32px rgba(13, 71, 161, 0.28);
+}
+
+.icct-hero .lead {
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.icct-stat-card {
+  border: none;
+  border-radius: var(--card-radius);
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.icct-stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.1);
+}
+
+.icct-stat-label {
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #6c757d;
+  font-weight: 600;
+}
+
+.icct-stat-value {
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #1a1a2e;
+}
+
+.icct-panel {
+  border: none;
+  border-radius: var(--card-radius);
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.07);
+}
+
+.icct-panel-header {
+  border-bottom: 1px solid #eef1f5;
+  padding-bottom: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.icct-window-card {
+  border-radius: var(--card-radius);
+  border: 1px solid #e8edf3;
+  background: #fff;
+  padding: 1.25rem;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.icct-window-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.1);
+}
+
+.icct-window-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+}
+
+.icct-window-card.window-1::before { background: var(--window-1); }
+.icct-window-card.window-2::before { background: var(--window-2); }
+.icct-window-card.window-3::before { background: var(--window-3); }
+
+.icct-window-card.window-1 { border-top-color: var(--window-1); }
+.icct-window-card.window-2 { border-top-color: var(--window-2); }
+.icct-window-card.window-3 { border-top-color: var(--window-3); }
+
+.icct-window-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.65rem;
+  font-weight: 700;
+  color: #fff;
+  font-size: 0.95rem;
+}
+
+.icct-window-badge.window-1 { background: var(--window-1); }
+.icct-window-badge.window-2 { background: var(--window-2); }
+.icct-window-badge.window-3 { background: var(--window-3); }
+
+.icct-code-badge {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+.icct-waiting-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  background: #f1f5f9;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #475569;
+}
+
+.icct-action-card {
+  border: 1px solid #e8edf3;
+  border-radius: var(--card-radius);
+  background: #fff;
+  padding: 1.25rem;
+  height: 100%;
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.icct-action-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+  border-color: #cfe0f5;
+  color: inherit;
+}
+
+.icct-action-card.featured {
+  border-color: #b3d4ff;
+  background: linear-gradient(180deg, #f8fbff 0%, #fff 100%);
+}
+
+.icct-action-icon {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.65rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: #fff;
+  background: var(--icct-primary);
+}
+
+.icct-form-card {
+  border: none;
+  border-radius: var(--card-radius);
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.07);
+}
+
+.icct-window-select {
+  cursor: pointer;
+}
+
+.icct-window-select input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.icct-window-select.selected .icct-window-card {
+  border-color: var(--icct-primary);
+  box-shadow: 0 0 0 2px rgba(13, 71, 161, 0.15), 0 8px 24px rgba(15, 23, 42, 0.08);
+}
+
+.icct-recommend-option {
+  border: 1px solid #e8edf3;
+  border-radius: 0.65rem;
+  padding: 0.85rem 1rem;
+  margin-bottom: 0.5rem;
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  transition: background 0.12s ease, border-color 0.12s ease;
+}
+
+.icct-recommend-option:hover {
+  background: #f8fbff;
+  border-color: #b3d4ff;
+  color: inherit;
+}
+
+.icct-ticket-number {
+  font-size: 2.25rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: var(--icct-primary-dark);
+}
+
+.icct-display-body {
+  background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%);
+  min-height: 100vh;
+}
+
+.icct-display-window {
+  border: none;
+  border-radius: var(--card-radius);
+  height: 100%;
+  overflow: hidden;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
+}
+
+.icct-display-window.window-1 .icct-display-accent { background: var(--window-1); }
+.icct-display-window.window-2 .icct-display-accent { background: var(--window-2); }
+.icct-display-window.window-3 .icct-display-accent { background: var(--window-3); }
+
+.icct-display-accent {
+  height: 5px;
+}
+
+.icct-display-inner {
+  background: #1e293b;
+  color: #fff;
+  padding: 1.25rem;
+}
+
+.icct-display-serving {
+  font-size: 2.5rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+}
+
+.icct-footer-note {
+  font-size: 0.8rem;
+  color: #6c757d;
+}
+
+.icct-login-body main {
+  min-height: calc(100vh - 72px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.icct-login-tabs .nav-link {
+  font-weight: 600;
+  color: #475569;
+  border-radius: 0.65rem;
+}
+
+.icct-login-tabs .nav-link.active {
+  background: var(--icct-primary);
+  color: #fff;
+}
